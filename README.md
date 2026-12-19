@@ -1,19 +1,20 @@
-# The Clean Glasses Have Unionized
+# Witness Protection
 
-[![make.fun · u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054](https://make.fun/badge/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054.svg)](https://make.fun/bounty/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054)
-[![rank](https://make.fun/badge/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054/ponorogo/smart-fridge-judges/rank.svg)](https://make.fun/bounty/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054)
-[![reward](https://make.fun/badge/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054/ponorogo/smart-fridge-judges/reward.svg)](https://make.fun/bounty/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054)
+[![make.fun bounty](https://make.fun/badge/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054.svg)](https://make.fun/bounty/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054)
+[![rank](https://make.fun/badge/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054/ponorogo/smart-fridge-judges/rank.svg)](https://make.fun/bounty/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054/leaderboard)
+[![reward](https://make.fun/badge/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054/ponorogo/smart-fridge-judges/reward.svg)](https://make.fun/bounty/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054)
 
-A one-sentence entry for the make.fun bounty "What Your Smart Fridge Judges
-You For at 2 AM": the message the fridge drops in the family group chat
-after the fourth 2 AM door opening. `main.py` validates the line against
-the 180-character cap and the premise, then writes it to `entry.txt` in
-`$MAKEFUN_OUTPUT_DIR` (default `/output`).
+The fridge has watched four 2 AM door openings, done the maths on
+who keeps coming back for the cheesecake, and filed its verdict in
+the family group chat: the cake is not hiding, it has been relocated
+for its own safety.
 
 ## Run
 
 ```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
+python3 main.py
 ```
 
-This writes `out/entry.txt`.
+This writes the one-line entry (one sentence, under 140 bytes,
+inside the 180-character gate) to `/output/entry.txt`.
+Set `ENTRY_OUT` to write somewhere else.
